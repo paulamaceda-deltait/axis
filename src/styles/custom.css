@@ -1,0 +1,58 @@
+/* Estilos personalizados para tablas - Header con fondo verde oscuro */
+.personas-table .ant-table-thead > tr > th,
+.unidades-table .ant-table-thead > tr > th,
+.ant-table-thead > tr > th {
+  background-color: #0d4d4d !important;
+  color: white !important;
+  font-weight: 600 !important;
+  border-bottom: none !important;
+  text-transform: none !important;
+  letter-spacing: normal !important;
+}
+
+.personas-table .ant-table-thead > tr > th::before,
+.unidades-table .ant-table-thead > tr > th::before,
+.ant-table-thead > tr > th::before {
+  display: none !important;
+}
+
+.personas-table .ant-table-thead > tr > th:hover,
+.unidades-table .ant-table-thead > tr > th:hover,
+.ant-table-thead > tr > th:hover {
+  background-color: #0d4d4d !important;
+}
+
+/* Ocultar la paginación por defecto de Ant Design */
+.personas-table .ant-table-pagination,
+.unidades-table .ant-table-pagination {
+  display: none !important;
+}
+
+/* Estilos para columnas fijas en scroll horizontal */
+.personas-table .ant-table-cell-fix-left,
+.personas-table .ant-table-cell-fix-right,
+.unidades-table .ant-table-cell-fix-left,
+.unidades-table .ant-table-cell-fix-right {
+  position: sticky !important;
+  z-index: 2;
+  background: white;
+}
+
+.personas-table .ant-table-thead .ant-table-cell-fix-left,
+.personas-table .ant-table-thead .ant-table-cell-fix-right,
+.unidades-table .ant-table-thead .ant-table-cell-fix-left,
+.unidades-table .ant-table-thead .ant-table-cell-fix-right {
+  background-color: #0d4d4d !important;
+  z-index: 3;
+}
+
+/* Sombras para columnas fijas cuando hay scroll */
+.personas-table .ant-table-ping-left .ant-table-cell-fix-left-last::after,
+.unidades-table .ant-table-ping-left .ant-table-cell-fix-left-last::after {
+  box-shadow: inset 10px 0 8px -8px rgba(0, 0, 0, 0.15);
+}
+
+.personas-table .ant-table-ping-right .ant-table-cell-fix-right-first::after,
+.unidades-table .ant-table-ping-right .ant-table-cell-fix-right-first::after {
+  box-shadow: inset -10px 0 8px -8px rgba(0, 0, 0, 0.15);
+}
